@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Seyi Adedokun — Résumé</title>
+<!--
+  Source for public/Seyi_Adedokun_Resume.pdf.
+  Rebuild the PDF (A4, one page) with:
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --no-pdf-header-footer \
+    --print-to-pdf=public/Seyi_Adedokun_Resume.pdf resume/resume.html
+-->
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #111;
+    font-size: 11px;
+    line-height: 1.45;
+    padding: 38px 46px 30px;
+    -webkit-print-color-adjust: exact;
+  }
+  a { color: inherit; text-decoration: none; }
+  a.u { text-decoration: underline; text-underline-offset: 1.5px; }
+  h1 { font-size: 31px; font-weight: 700; letter-spacing: -0.4px; line-height: 1.05; }
+  .role { font-size: 12.5px; font-weight: 700; margin-top: 6px; }
+  .contact { color: #555; margin-top: 5px; font-size: 10px; }
+  .contact span.sep { margin: 0 5px; color: #999; }
+  header { border-bottom: 2.5px solid #111; padding-bottom: 9px; }
+  h2 {
+    font-size: 10px; font-weight: 700; letter-spacing: 0.9px; text-transform: uppercase;
+    border-bottom: 1px solid #bbb; padding-bottom: 3px; margin: 14px 0 6px;
+  }
+  .summary { color: #222; }
+  table.skills { border-collapse: collapse; }
+  table.skills td { padding: 0.5px 0; vertical-align: top; }
+  table.skills td.k { font-weight: 700; width: 74px; }
+  table.skills td.v { padding-right: 18px; }
+  .job { margin-bottom: 7px; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .job-head .meta { color: #444; white-space: nowrap; margin-left: 12px; }
+  .job-head b { font-weight: 700; }
+  .type { color: #555; }
+  ul { list-style: none; margin-top: 1px; }
+  li { padding-left: 10px; text-indent: -10px; }
+  li::before { content: "•\00a0\00a0"; }
+  .edu { display: flex; justify-content: space-between; align-items: baseline; }
+  .edu + .sub { margin-bottom: 4px; }
+  i { color: #222; }
+</style>
+</head>
+<body>
+<header>
+  <h1>SEYI ADEDOKUN</h1>
+  <div class="role">Software Engineer — Web &amp; Mobile</div>
+  <div class="contact">
+    Nigeria · Open to remote &amp; international roles<span class="sep">·</span>+234 812 334 9325<span class="sep">·</span><a href="mailto:adedokunseyi96@gmail.com">adedokunseyi96@gmail.com</a><br>
+    <a href="https://seyiportfolio.vercel.app/">seyiportfolio.vercel.app</a><span class="sep">·</span><a href="https://github.com/oluwaseyi9325">github.com/oluwaseyi9325</a><span class="sep">·</span><a href="https://www.linkedin.com/in/seyiadedokun/">linkedin.com/in/seyiadedokun</a>
+  </div>
+</header>
+
+<h2>Summary</h2>
+<p class="summary">Software Engineer with 5+ years building fast, reliable web and mobile products for startups and product teams across Africa and beyond. Shipped apps to the Google Play Store and Apple App Store, built a learning platform serving 10,000+ learners and an AI-powered job-matching platform, and taught software engineering for nearly three years.</p>
+
+<h2>Skills</h2>
+<table class="skills">
+  <tr><td class="k">Languages</td><td class="v">JavaScript, TypeScript, Python, Dart</td><td class="k">Frontend</td><td class="v">React.js, Next.js, Angular, Vue.js, Svelte</td></tr>
+  <tr><td class="k">Mobile</td><td class="v">React Native, Expo, Flutter</td><td class="k">Databases</td><td class="v">MongoDB, MySQL</td></tr>
+  <tr><td class="k">Backend</td><td class="v" colspan="3">Node.js, Express.js, NestJS, GraphQL, REST APIs</td></tr>
+  <tr><td class="k">Tools</td><td class="v" colspan="3">Redux, Firebase, Paystack, Stripe</td></tr>
+  <tr><td class="k">Delivery</td><td class="v" colspan="3">CI/CD (GitHub Actions), Vercel, Firebase Hosting, Agile / Scrum</td></tr>
+</table>
+
+<h2>Experience</h2>
+
+<div class="job">
+  <div class="job-head"><div><b><a href="https://tredibooks.com/">Tredi (ODJ Tech)</a></b> — Mobile Developer (React Native) <span class="type">· Contract</span></div><div class="meta">Remote · Dec 2025 – Present</div></div>
+  <ul>
+    <li>Ship TrediBooks, a mobile invoicing, expense and product management app, live on <a class="u" href="https://play.google.com/store/apps/details?id=com.odjtech.tredi">Google Play</a> and the <a class="u" href="https://apps.apple.com/us/app/tredibooks/id6756811332">App Store</a>.</li>
+    <li>Engineered full offline support: users keep working without internet, and data syncs automatically when they reconnect.</li>
+    <li>Design intuitive UI flows for business owners managing their finances on the go.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head"><div><b><a href="https://conclaseint.com/">Conclase</a></b> — Frontend Developer <span class="type">· Full-time</span></div><div class="meta">Lagos, Nigeria · Jul 2025 – Present</div></div>
+  <ul>
+    <li>Deliver multiple web products for the company using React.js and Next.js.</li>
+    <li>Launched <a href="https://stacstart.com/">Stacstart</a>, a platform combining an LMS with AI-powered job matching, including AI course video generation.</li>
+    <li>Created and maintain the Conclase Academy LMS for course delivery and student management, serving 10,000+ learners.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head"><div><b><a href="https://smartmartng.com/">Smartmart</a></b> — Mobile Developer (React Native) <span class="type">· Full-time</span></div><div class="meta">Remote, Abuja · Mar 2025 – Nov 2025</div></div>
+  <ul>
+    <li>Launched the SmartMart shopping and delivery app on the <a class="u" href="https://play.google.com/store/apps/details?id=com.smartmart.shopsmart">Google Play Store</a> and <a class="u" href="https://apps.apple.com/us/app/smartmart/id6749483719">Apple App Store</a>.</li>
+    <li>Monitored and optimised app performance weekly, reducing crash rates and improving responsiveness across devices.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head"><div><b>Afrikdish</b> — Frontend Developer Lead <span class="type">· Contract</span></div><div class="meta">Canada (Remote) · May 2024 – Mar 2025</div></div>
+  <ul>
+    <li>Led the frontend of an e-commerce platform for African food delivery in Canada.</li>
+    <li>Created user, vendor and admin dashboards and integrated Stripe for secure payments.</li>
+    <li>Ran weekly Scrum meetings and coordinated deployments with the DevOps team.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head"><div><b><a href="https://porchplus.com/">PorchPlus</a></b> — Mobile Developer (React Native) <span class="type">· Part-time</span></div><div class="meta">Remote · Feb 2024 – Jul 2025</div></div>
+  <ul>
+    <li>Shipped two React Native apps, a <a class="u" href="https://apps.apple.com/ng/app/porchplus-rent-a-new-home/id6738395263">Tenant App</a> and a <a class="u" href="https://apps.apple.com/ng/app/porchplus-property-manager/id6745434612">Property Management App</a>, for landlords and property managers.</li>
+    <li>Integrated in-app chat so tenants and landlords can message each other directly.</li>
+    <li>Added push notifications and geolocation to improve engagement and property discovery.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head"><div><b><a href="https://rubiestech.org/">Rubies Technology</a></b> — Frontend Developer <span class="type">· Contract</span></div><div class="meta">Remote · Jul 2023 – Jan 2025</div></div>
+  <ul>
+    <li>Developed and maintained company software using Next.js and Tailwind CSS, integrated with RESTful APIs.</li>
+    <li>Mentored junior staff and young learners in HTML, CSS and JavaScript fundamentals.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head"><div><b><a href="https://sqi.edu.ng/">SQI College of ICT</a></b> — Software Developer Instructor</div><div class="meta">Ogbomoso, Nigeria · Aug 2020 – May 2023</div></div>
+  <ul>
+    <li>Taught Next.js, Node.js, GraphQL and cloud hosting to software engineering students.</li>
+    <li>Mentored students on real-world development practices, project management and career growth.</li>
+  </ul>
+</div>
+
+<h2>Selected Projects</h2>
+<ul>
+  <li><b><a href="https://pitchigh.com/">PitcHigh</a></b> — Career platform for IT Audit, GRC and InfoSec professionals. <i>React, Next.js, Node.js</i></li>
+  <li><b><a href="https://github.com/oluwaseyi9325/pr-buddy-ai">PR Buddy AI</a></b> (open source) — Summarises GitHub pull requests with OpenAI. <i>Node.js, OpenAI API</i></li>
+  <li><b><a href="https://unispendtracker.com/">Unispend</a></b> — Campus QR-code payment app with P2P transfers and expense tracking, live on <a class="u" href="https://play.google.com/store/apps/details?id=com.unispendtracker.app">Google Play</a>. <i>React Native</i></li>
+</ul>
+
+<h2>Education &amp; Certifications</h2>
+<div class="edu"><div><b>Ladoke Akintola University of Technology</b> — Oyo State, Nigeria</div><div class="meta">Dec 2018 – Apr 2024</div></div>
+<div class="sub">B.Tech., Pure and Applied Physics · Second Class Upper (4.08 / 5.00)</div>
+<div class="edu"><div><b>SQI College of ICT</b> — Professional Certificate, Software Engineering</div></div>
+<div class="sub" style="margin-top:4px"><b>Certifications:</b> Full Stack Engineer, SQI (2022) · JavaScript Programming Crash Course (2024) · React + Redux (2020)</div>
+</body>
+</html>
